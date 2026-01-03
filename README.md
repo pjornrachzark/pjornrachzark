@@ -15,7 +15,7 @@ My Learning & Practice Repositories:
                 
 <div style="display:flex; gap:8px;">
   <span>
-    <a href="https://www.linkedin.com/in/sviatoslav-h-862220269/" target="_blank" rel="noreferrer">
+    <a href="https://www.linkedin.com/in/sviatoslav-huzel/" target="_blank" rel="noreferrer">
       <picture>
         <source media="(prefers-color-scheme: dark)"
                 srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
