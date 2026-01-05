@@ -2,17 +2,18 @@
 
 I'm a Technical Support Manager with a strong background in customer support, pedagogy and complex technical environments. Over the past 5+ years in tutoring and support leadership, I have learned how to take complicated technical ideas and explain them in a way that feels clear, engaging, and useful to people.
 
-My Learning & Practice Repositories:
+My Learning & Practice Repositories I'm currently building:
 
 - 🔌 **AI Tool Experiments** — API calls, configs, and troubleshooting notes
 - 📊 **SQL Exercises** — practical queries for support scenarios
-- 🧰 **Python Utilities** — small scripts for inspection and automation<br><br><br><br>
+- 🧰 **Python Utilities** — small scripts for inspection and automation<br><br>
 
 *   🖥️  See my portfolio at [Artstation](http://www.artstation.com/pjornrachzark5)
 *   ✉️  You can contact me at [sviatoslav.huzel@outlook.com](mailto:sviatoslav.huzel@outlook.com)
 
   My Socials
-                
+
+  <p>
 <div style="display:flex; gap:8px;">
   <span>
     <a href="https://www.linkedin.com/in/sviatoslav-huzel/" target="_blank" rel="noreferrer">
@@ -46,7 +47,7 @@ My Learning & Practice Repositories:
     </a>
   </span>
 </div>
-
+</p>
 
 
 
