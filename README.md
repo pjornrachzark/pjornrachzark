@@ -2,7 +2,7 @@
 
 I'm a Technical Support Manager with a strong background in customer support, pedagogy and complex technical environments. Over the past 5+ years in tutoring and support leadership, I have learned how to take complicated technical ideas and explain them in a way that feels clear, engaging, and useful to people.
 
-My Learning & Practice Repositories I'm currently building:
+Learning & Practice Repositories I'm currently building:
 
 - 🔌 **AI Tool Experiments** — API calls, configs, and troubleshooting notes
 - 📊 **SQL Exercises** — practical queries for support scenarios
