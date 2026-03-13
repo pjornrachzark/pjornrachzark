@@ -1,33 +1,7 @@
 ## Hi there 👋
 
-Learning & Practice Repositories I'm currently building:
-
-- 🔌 **AI Tool Experiments** — API calls, configs, and troubleshooting notes
-- 📊 **SQL Exercises** — practical queries for support scenarios
-- 🧰 **Python Utilities** — small scripts for inspection and automation<br><br>
-
 *   🖥️  See my portfolio at [Artstation](http://www.artstation.com/pjornrachzark5)
 *   ✉️  You can contact me at [sviatoslav.huzel@outlook.com](mailto:sviatoslav.huzel@outlook.com)
-
-  My Socials
-
-  <p>
-<div style="display:flex; gap:8px;">
-  <span>
-    <a href="https://www.linkedin.com/in/sviatoslav-huzel/" target="_blank" rel="noreferrer">
-      <picture>
-        <source media="(prefers-color-scheme: dark)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-        <source media="(prefers-color-scheme: light)"
-                srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-        <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg"
-             width="32"
-             height="32"
-             alt="LinkedIn"
-             title="LinkedIn" />
-      </picture>
-    </a>
-  </span>
 
   <span>
     <a href="https://discord.com/users/basilisk6484" target="_blank" rel="noreferrer">
