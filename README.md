@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 *   🖥️  See my portfolio at [Artstation](http://www.artstation.com/pjornrachzark5)
-*   ✉️  You can contact me at [sviatoslav.huzel@outlook.com](mailto:sviatoslav.huzel@outlook.com)
+*   ✉️  You can contact me at [sviatoslav.h@proton.me](mailto:sviatoslav.h@proton.me)
 
   <span>
     <a href="https://discord.com/users/basilisk6484" target="_blank" rel="noreferrer">
